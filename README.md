@@ -78,8 +78,8 @@ Al arrancar el backend, el archivo `backend/peluqueria.db` se crea automáticame
 ### 1. Clonar el repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd <NOMBRE_DE_LA_CARPETA>
+git clone https://github.com/Jocarfl/actividad1_IA.git
+cd actividad1_IA
 ```
 
 ### 2. Poner en marcha el Backend
